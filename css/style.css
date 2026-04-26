@@ -1,0 +1,193 @@
+body {
+  background: #050505;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+
+/* Header */
+.header nav {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  gap: 15px;
+  opacity: 0.7;
+}
+.header nav a, .theme-toggle {
+  background: #111;
+  border: 1px solid #222;
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: #888;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.header nav a:hover, .theme-toggle:hover {
+  color: #fff;
+  opacity: 1;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 120px auto;
+  padding: 0 20px;
+}
+.status-pill {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: #888;
+}
+.hero h1 {
+  font-size: 64px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.hero h2 {
+  font-size: 24px;
+  color: #aaa;
+}
+.hero p {
+  color: #888;
+  margin: 20px 0;
+}
+.buttons a {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 12px;
+  padding: 10px 18px;
+  margin-right: 10px;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.buttons a:hover {
+  background: #1a1a1a;
+  box-shadow: 0 0 8px rgba(179,102,255,0.4);
+}
+
+/* Code card */
+.code-card {
+  background: #0d0d0d;
+  border: 1px solid #222;
+  border-radius: 16px;
+  padding: 20px;
+  max-width: 400px;
+  animation: float 6s ease-in-out infinite;
+}
+.code-card pre {
+  color: #ccc;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.window-dots {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.window-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #333;
+}
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Tech background */
+.tech-bg {
+  text-align: center;
+  font-size: 64px;
+  color: rgba(255,255,255,0.05);
+  margin: 80px 0;
+  letter-spacing: 8px;
+}
+
+/* Projects */
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 20px;
+}
+.project-card {
+  background: #0d0d0d;
+  border: 1px solid #222;
+  border-radius: 16px;
+  padding: 20px;
+  transition: 0.3s;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: #b366ff;
+  box-shadow: 0 0 12px rgba(179,102,255,0.3);
+}
+.project-card .label {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* Collaboration */
+.collab {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 100px auto;
+  gap: 40px;
+}
+.collab-left h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+.collab-left p {
+  color: #888;
+}
+.collab-left .btn.main {
+  background: #fff;
+  color: #000;
+  padding: 12px 24px;
+  border-radius: 24px;
+  text-decoration: none;
+}
+.collab-right ul {
+  list-style: none;
+  padding: 0;
+}
+.collab-right li {
+  color: #888;
+  margin-bottom: 8px;
+}
+
+/* Photo */
+#photoContent img, #photoPreview img {
+  max-width: 250px;
+  border-radius: 16px;
+  border: 1px solid #333;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+footer .socials a {
+  margin: 0 8px;
+  color: #666;
+  text-decoration: none;
+}
